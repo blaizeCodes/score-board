@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+}
+
+.test-border {
+    border: 1px dotted red;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    gap: 100px;
+}
+
+.team-score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team-title {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #EEEEEE;
+    font-size: 40px;
+    margin-bottom: 21px;
+}
+
+.score-board {
+    width: 155px;
+    height: 120px;
+    border-radius: 5px;
+    background-color: #080001;
+    color: #F94F6D;
+    font-size: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.amount {
+    width: 155px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin: 26px 0 0 0;
+}
+
+.box {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #9AABD8;
+}
+
+.new-game-section {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0 0 0;
+}
+
+.new-game-btn {
+    width: 90px;
+    height: 45px;
+    border: 2px solid #2C6E49;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: #2C6E49;
+    font-weight: bold;
+    
+    
+}
